@@ -1,0 +1,9 @@
+# Minimal requirements for test project
+# No actual dependencies needed for basic script
+
+# Optional: Add any dependencies if extending functionality
+# numpy==1.24.3
+# pandas==2.0.3
+
+# Placeholder for demonstration
+python-dateutil>=2.8.2
